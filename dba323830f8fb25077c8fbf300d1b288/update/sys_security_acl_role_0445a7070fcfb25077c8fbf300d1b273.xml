@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+    <sys_security_acl_role action="INSERT_OR_UPDATE">
+        <sys_class_name>sys_security_acl_role</sys_class_name>
+        <sys_created_by>vamsi.mamidala@snc</sys_created_by>
+        <sys_created_on>2026-02-18 20:32:53</sys_created_on>
+        <sys_id>0445a7070fcfb25077c8fbf300d1b273</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_snc_prabhakar_0_test.x_snc_prabhakar_0.admin</sys_name>
+        <sys_package display_value="Prabhakar App" source="x_snc_prabhakar_0">dba323830f8fb25077c8fbf300d1b288</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Prabhakar App">dba323830f8fb25077c8fbf300d1b288</sys_scope>
+        <sys_security_acl display_value="x_snc_prabhakar_0_test">0045a7070fcfb25077c8fbf300d1b247</sys_security_acl>
+        <sys_update_name>sys_security_acl_role_0445a7070fcfb25077c8fbf300d1b273</sys_update_name>
+        <sys_updated_by>vamsi.mamidala@snc</sys_updated_by>
+        <sys_updated_on>2026-02-18 20:32:53</sys_updated_on>
+        <sys_user_role display_value="x_snc_prabhakar_0.admin" name="x_snc_prabhakar_0.admin">53a363830f8fb25077c8fbf300d1b20c</sys_user_role>
+    </sys_security_acl_role>
+</record_update>
